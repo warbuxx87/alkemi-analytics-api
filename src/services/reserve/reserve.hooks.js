@@ -1,5 +1,4 @@
-
-
+const processReserveValues = require('../../hooks/process-reserve-values');
 module.exports = {
   before: {
     all: [],
@@ -15,8 +14,8 @@ module.exports = {
     all: [],
     find: [],
     get: [],
-    create: [],
-    update: [],
+    create: [processReserveValues()],
+    update: [processReserveValues()],
     patch: [],
     remove: []
   },

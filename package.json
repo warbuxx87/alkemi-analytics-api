@@ -5,8 +5,19 @@
   "homepage": "https://alkemi.docs.apiary.io/",
   "main": "src",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://bitbucket.org/project-alkemi/alkemi-analytics-api.git"
+  },
   "keywords": [
-    "feathers"
+    "alkemi",
+    "feathers",
+    "API",
+    "Analytics",
+    "Smart Contracts",
+    "Ethereum",
+    "NOSQL",
+    "REST"
   ],
   "author": {
     "name": "Ryan Breen",
