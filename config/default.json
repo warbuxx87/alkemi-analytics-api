@@ -1,0 +1,14 @@
+{
+  "host": "localhost",
+  "port": 3030,
+  "public": "../public/",
+  "paginate": {
+    "default": 10,
+    "max": 50
+  },
+  "network": "rinkeby",
+  "etherscan": "http://api-rinkeby.etherscan.io/api",
+  "etherscan_key": "YOUR_API_KEY",
+  "smartcontract": "0x9f05c4bf275051d588a326a481620c8d5e34b61b",
+  "nedb": "../data"
+}
