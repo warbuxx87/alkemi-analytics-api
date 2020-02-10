@@ -6,6 +6,8 @@
 
 This project uses [Feathers](http://feathersjs.com). An open source web framework for building modern real-time applications.
 
+[API Blueprint](https://alkemi.docs.apiary.io/)
+
 ## Getting Started
 
 Getting up and running is as easy as 1, 2, 3.
