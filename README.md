@@ -1,3 +1,21 @@
+# Alkemi Analytics API
+
+> Feathers.js REST and real-time API that tracks Alkemi Network on-chain activity as time series: deposits, reserves and token values.
+
+<p>
+<img src="https://img.shields.io/badge/Feathers-333333?style=flat-square&logo=feathersjs&logoColor=white" alt="Feathers" />
+<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+</p>
+
+**About this repo:** Built by me in 2020. The API contract is in API Blueprint and is tested with Dredd. The original README follows.
+
+---
+
+<details open>
+<summary><b>Original README</b></summary>
+
 # alkemi-analytics-api
 
 > A restful API that monitors the Alkemi Network and delivers analytics for on-chain transactions, liquidity reserve creations, deposit amounts and token values over a time-series.
@@ -57,3 +75,6 @@ $ docker run -d -p 3030:3030 --name alkemi-analytics-api
 ## Help
 
 For more information on all the things you can do with Feathers visit [docs.feathersjs.com](http://docs.feathersjs.com).
+
+
+</details>
